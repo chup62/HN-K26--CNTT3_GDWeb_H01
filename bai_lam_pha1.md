@@ -1,11 +1,11 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 04
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
-- **Hệ điều hành (Windows/macOS):**
-- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
+- **Họ tên:**NGUYEN TRUNG THANH  
+- **Lớp:**CNTT3
+- **Link repository:**https://github.com/chup62/HN-K26--CNTT3_GDWeb_H01
+- **Hệ điều hành (Windows/macOS):**WINDOWS  
+- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**CHORME
 
 > Pha 1 chấm trực tiếp trên các file trong thư mục nhipkhoe. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 
